@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DENR Logo Placeholder</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f8f9fa;
+        }
+        .logo-placeholder {
+            text-align: center;
+            padding: 20px;
+            border: 2px dashed #28a745;
+            border-radius: 10px;
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-placeholder">
+        <h3 style="color: #28a745;">DENR LOGO</h3>
+        <p style="color: #6c757d;">(Placeholder Image)</p>
+    </div>
+</body>
+</html>
