@@ -1,6 +1,6 @@
 <?php
 // Alerts dashboard for ECOSOUND AI
-include_once '../../config/database.php';
+include_once '../../../config/database.php';
 
 // Initialize database connection
 $database = new Database();
